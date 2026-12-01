@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-03",
-  "checked": "2026-11-04",
+  "date": "2026-12-01",
+  "checked": "2026-12-01",
   "files": [
     {
       "file": "raw/GDP.csv",
       "bytes": 6419,
-      "sha256": "209e45690e4a85a6e99578c0a2ad6f1860875f61824dd2f67f9cba25386abd9e",
+      "sha256": "4d486572ad2e9611d2739aa0d9cd0a2f146bcf78b74a8f7fc2eef6fdd2400be7",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP"
     },
     {
       "file": "raw/spf_medians.xlsx",
-      "bytes": 554444,
-      "sha256": "d296e737331c406f7680414504a0d005472743709387f8fda6d969a1d2200977",
+      "bytes": 556906,
+      "sha256": "400b5f34fc6c749031f929c6809115e773ece6cc4afa9d479b097585892f593e",
       "source": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/survey-of-professional-forecasters/historical-data/medianLevel.xlsx?hash=E52F5DEF4551C3EBD24031A04CE6E98A&sc_lang=en"
     },
     {
